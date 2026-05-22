@@ -1,2 +1,3 @@
 Nginx cofigured 
 Docker configured
+kubernetes configured
