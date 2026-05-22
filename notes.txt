@@ -1,1 +1,3 @@
 My first Git project
+Learning Git day 1
+
