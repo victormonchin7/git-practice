@@ -1,2 +1,3 @@
 Docker installed
 Docker running
+Docker container started
