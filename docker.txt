@@ -1,3 +1,5 @@
 Docker installed
 Docker running
 Docker container started
+Docker network created
+Docker service running
