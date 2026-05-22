@@ -1,2 +1,3 @@
 Nginx server installed 
 Docker Installed
+Git is awesome 
