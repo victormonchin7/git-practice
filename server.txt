@@ -1,5 +1,1 @@
-Nginx server installed 
-Docker Installed
-Git is awesome 
-Nginx configered 
-Docker configured
+Version from conflict brach 
