@@ -1,1 +1,3 @@
 Version from master branch
+Version from conflict brach 
+
